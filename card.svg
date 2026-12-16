@@ -1,24 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="670" font-family="Consolas,Menlo,monospace" font-size="15" fill="#c9d1d9">
 <rect width="1000" height="670" rx="12" fill="#161b22"/>
-<text x="20" y="100" xml:space="preserve"></text>
-<text x="20" y="119" xml:space="preserve"></text>
-<text x="20" y="138" xml:space="preserve"></text>
-<text x="20" y="157" xml:space="preserve"></text>
-<text x="20" y="176" xml:space="preserve"></text>
-<text x="20" y="195" xml:space="preserve">    ##############      ##########      </text>
-<text x="20" y="214" xml:space="preserve">    ##############      ##########      </text>
-<text x="20" y="233" xml:space="preserve">    ####              ####      ####    </text>
-<text x="20" y="252" xml:space="preserve">    ####              ####      ####    </text>
-<text x="20" y="271" xml:space="preserve">    ####              ####      ####    </text>
-<text x="20" y="290" xml:space="preserve">    ####              ####      ####    </text>
-<text x="20" y="309" xml:space="preserve">    ############      ####      ####    </text>
-<text x="20" y="328" xml:space="preserve">    ############      ####      ####    </text>
-<text x="20" y="347" xml:space="preserve">    ####              ####      ####    </text>
-<text x="20" y="366" xml:space="preserve">    ####              ####      ####    </text>
-<text x="20" y="385" xml:space="preserve">    ####              ####      ####    </text>
-<text x="20" y="404" xml:space="preserve">    ####              ####      ####    </text>
-<text x="20" y="423" xml:space="preserve">    ##############      ##########      </text>
-<text x="20" y="442" xml:space="preserve">    ##############      ##########      </text>
+<text x="20" y="100" xml:space="preserve">+++++++++++++*+=-.......::=+++++++++====</text>
+<text x="20" y="119" xml:space="preserve">++++++++++**+-.            .-++++++++===</text>
+<text x="20" y="138" xml:space="preserve">++++++****+:.                .-++++++++=</text>
+<text x="20" y="157" xml:space="preserve">+++******+.                    -++++++++</text>
+<text x="20" y="176" xml:space="preserve">+********:                      =+++++++</text>
+<text x="20" y="195" xml:space="preserve">********=   .:::----::::...     :+++++++</text>
+<text x="20" y="214" xml:space="preserve">********+.  :----==--:::.....   :+++++++</text>
+<text x="20" y="233" xml:space="preserve">*********. .==--====---::....  .+*++++++</text>
+<text x="20" y="252" xml:space="preserve">*********+..=-:::::---:....... =*+++++++</text>
+<text x="20" y="271" xml:space="preserve">**********+:=--:.::--:..:.....:***++++++</text>
+<text x="20" y="290" xml:space="preserve">***********====----==:..:.....=****+++++</text>
+<text x="20" y="309" xml:space="preserve">***********=++=======:..::::.:+***++++++</text>
+<text x="20" y="328" xml:space="preserve">************=+=+==-==:..:::..=****++++++</text>
+<text x="20" y="347" xml:space="preserve">************=====-:::. .::..:+****++++++</text>
+<text x="20" y="366" xml:space="preserve">************+==-:---::......=****+++++++</text>
+<text x="20" y="385" xml:space="preserve">************#+---==-==:...:=****++++++++</text>
+<text x="20" y="404" xml:space="preserve">*********###%-::-----:::...+**++++++++++</text>
+<text x="20" y="423" xml:space="preserve">****###%%%%%%-.........   .++++++++++===</text>
+<text x="20" y="442" xml:space="preserve">##%%%%%%%%%%%+.::........ =#*++******++=</text>
+<text x="20" y="461" xml:space="preserve">%%%%%%#%%%%@%*-.:-:::::..=%%#****######*</text>
+<text x="20" y="480" xml:space="preserve">%%%#%%%%%%%%%#*=::::-:::+%%%#****#######</text>
+<text x="20" y="499" xml:space="preserve">%%%%#%%%%###%%##*-::--=#%%%#=+*#####%%##</text>
+<text x="20" y="518" xml:space="preserve">%%%%%##%%%%%%%%%##=:-*%%%#***######%%%%%</text>
+<text x="20" y="537" xml:space="preserve">##%%%%##%%%%%%%%%%%**%#####%########%%%%</text>
+<text x="20" y="556" xml:space="preserve">##%%%%%###%%%%%%%%%%%##%%%##########%%%#</text>
 <text x="410" y="35" xml:space="preserve">emmanuel@oghene ————————————————————————————————————————</text>
 <text x="410" y="58" xml:space="preserve">. <tspan fill="#ffa657">OS</tspan>: ........................... <tspan fill="#a5d6ff">Windows 11, Android 17</tspan></text>
 <text x="410" y="81" xml:space="preserve">. <tspan fill="#ffa657">IDE</tspan>: ......................................... <tspan fill="#a5d6ff">VS Code</tspan></text>
@@ -43,6 +49,6 @@
 <text x="410" y="518" xml:space="preserve">- GitHub Stats —————————————————————————————————————————</text>
 <text x="410" y="541" xml:space="preserve">. <tspan fill="#ffa657">Public repos</tspan>: ..................................... <tspan fill="#a5d6ff">41</tspan></text>
 <text x="410" y="564" xml:space="preserve">. <tspan fill="#ffa657">Stars</tspan>: ............................................. <tspan fill="#a5d6ff">0</tspan></text>
-<text x="410" y="587" xml:space="preserve">. <tspan fill="#ffa657">Commits</tspan>: ......................................... <tspan fill="#a5d6ff">530</tspan></text>
+<text x="410" y="587" xml:space="preserve">. <tspan fill="#ffa657">Commits</tspan>: ......................................... <tspan fill="#a5d6ff">531</tspan></text>
 <text x="410" y="610" xml:space="preserve">. <tspan fill="#ffa657">Followers</tspan>: ......................................... <tspan fill="#a5d6ff">0</tspan></text>
 </svg>
